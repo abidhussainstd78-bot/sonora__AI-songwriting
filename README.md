@@ -4,6 +4,13 @@ A responsive Next.js workspace for original lyric generation, music-production p
 
 > This repository contains source code, not a configured Supabase project or deployed demo. Add your own Supabase credentials and apply the database migration before signing up. No demo user, API secret, or generated sample response is included.
 
+## Live deployment
+
+- Live app: https://salman-raza-songwriting-studio.vercel.app
+- GitHub repository: https://github.com/abidhussainstd78-bot/sonora__AI-songwriting
+- Test account: `studio.test@sonora.app`
+- Test password: `StudioTest123!`
+
 ## Features
 
 - Supabase email/password signup, login, logout, and protected `/studio`.
